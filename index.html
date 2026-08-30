@@ -1,31 +1,31 @@
 <!DOCTYPE html>
-<html lang="ja" class="dark">
+<html lang="en" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>スザン | Creative Developer & Software Engineer</title>
+  <title>スザン| Creative Developer & Software Engineer</title>
   <meta name="description" content="スザン - Creative Developer & Software Engineer specializing in modern web applications, interactive interfaces, and fluid scroll-based animations." />
   
   <!-- Favicon / SVG Icon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://w3.org' viewBox='0 0 24 24' fill='%236366f1'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236366f1'><path d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/></svg>" />
 
   <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans, JetBrains Mono -->
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Lucide Icons CDN -->
-  <script src="https://unpkg.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
 
   <!-- GSAP & ScrollTrigger CDN -->
-  <script src="https://cloudflare.com"></script>
-  <script src="https://cloudflare.com"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 
   <!-- Lenis Smooth Scroll CDN -->
-  <script src="https://unpkg.com"></script>
+  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js"></script>
 
   <!-- Tailwind CSS CDN -->
-  <script src="https://tailwindcss.com"></script>
+  <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -73,12 +73,12 @@
       <a href="#hero" class="brand-logo flex items-center gap-2 group">
         <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-purple-600 to-pink-500 p-[2px] shadow-lg shadow-indigo-500/20 group-hover:scale-105 transition-transform duration-300">
           <div class="w-full h-full bg-slate-950 rounded-[10px] flex items-center justify-center font-mono font-bold text-lg text-white">
-            スザン
+            SK
           </div>
         </div>
         <div class="flex flex-col">
-          <span class="font-display font-bold text-base tracking-tight text-white group-hover:text-indigo-400 transition-colors">スザン</span>
-          <span class="text-[10px] font-mono text-slate-400 tracking-wider uppercase">ポートフォリオ2026</span>
+          <span class="font-display font-bold text-base tracking-tight text-white group-hover:text-indigo-400 transition-colors">Sujan Kumar</span>
+          <span class="text-[10px] font-mono text-slate-400 tracking-wider uppercase">Portfolio 2026</span>
         </div>
       </a>
 
@@ -147,8 +147,1056 @@
           <i data-lucide="sparkles" class="w-4 h-4 text-purple-400"></i>
           <span>GSAP Motion</span>
         </div>
+        <div class="parallax-badge badge-3" data-speed="0.25">
+          <i data-lucide="cpu" class="w-4 h-4 text-cyan-400"></i>
+          <span>Modern Web</span>
+        </div>
       </div>
+
+      <!-- Hero Main Content -->
+      <div class="max-w-4xl mx-auto text-center z-10 hero-content">
+        
+        <!-- Status Pill -->
+        <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 text-emerald-400 text-xs font-mono mb-8 hero-anim">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          <span class="w-2 h-2 rounded-full bg-emerald-400 absolute"></span>
+          <span>Available for New Projects & Roles</span>
+        </div>
+
+        <!-- Main Heading with Gradient Clip -->
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-display font-extrabold tracking-tight leading-[1.1] mb-6 hero-anim">
+          Crafting <span class="gradient-text">Fluid Motion</span> & <br class="hidden sm:inline" />
+          High-Impact Digital Products
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="text-base sm:text-xl text-slate-300 max-w-2xl mx-auto font-normal leading-relaxed mb-10 hero-anim text-balance">
+          Hi, I'm <strong class="text-white font-semibold">Sujan Kumar</strong>. A creative engineer building scalable web applications with delightful user experiences, precise micro-interactions, and scroll-driven storytelling.
+        </p>
+
+        <!-- CTA Action Buttons -->
+        <div class="flex flex-wrap items-center justify-center gap-4 hero-anim">
+          <a href="#projects" class="btn-primary group">
+            <span>Explore Projects</span>
+            <i data-lucide="arrow-down" class="w-4 h-4 group-hover:translate-y-1 transition-transform"></i>
+          </a>
+          <a href="#contact" class="btn-secondary group">
+            <i data-lucide="mail" class="w-4 h-4 text-indigo-400"></i>
+            <span>Get in Touch</span>
+          </a>
+          <a href="#experience" class="btn-ghost">
+            <i data-lucide="file-text" class="w-4 h-4"></i>
+            <span>Experience</span>
+          </a>
+        </div>
+
+        <!-- Tech Stack Pill Ribbon -->
+        <div class="mt-14 pt-8 border-t border-white/10 flex flex-wrap items-center justify-center gap-3 sm:gap-6 text-xs font-mono text-slate-400 hero-anim">
+          <span class="text-slate-500 uppercase tracking-widest text-[11px]">Core Arsenal:</span>
+          <div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/5 border border-white/10"><i data-lucide="layers" class="w-3.5 h-3.5 text-indigo-400"></i> React / Next.js</div>
+          <div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/5 border border-white/10"><i data-lucide="code" class="w-3.5 h-3.5 text-blue-400"></i> TypeScript</div>
+          <div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/5 border border-white/10"><i data-lucide="play" class="w-3.5 h-3.5 text-emerald-400"></i> GSAP Motion</div>
+          <div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/5 border border-white/10"><i data-lucide="server" class="w-3.5 h-3.5 text-purple-400"></i> Node / Python</div>
+          <div class="flex items-center gap-1.5 px-3 py-1 rounded-lg bg-white/5 border border-white/10"><i data-lucide="palette" class="w-3.5 h-3.5 text-cyan-400"></i> Tailwind CSS</div>
+        </div>
+
+      </div>
+
+      <!-- Animated Scroll Down Indicator -->
+      <a href="#video-showcase" class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer group" aria-label="Scroll Down">
+        <span class="text-[10px] font-mono tracking-widest uppercase text-slate-500 group-hover:text-indigo-400">Scroll to Explore</span>
+        <div class="w-5 h-9 rounded-full border-2 border-slate-500/50 flex items-start justify-center p-1 group-hover:border-indigo-400 transition-colors">
+          <div class="w-1.5 h-2.5 rounded-full bg-indigo-400 animate-scroll-bounce"></div>
+        </div>
+      </a>
+
     </section>
+
+    <!-- ==================== SCROLL-DRIVEN VIDEO SHOWCASE SECTION ==================== -->
+    <section id="video-showcase" class="scroll-video-section relative bg-slate-950/80 border-y border-white/5 py-24 overflow-hidden">
+      
+      <!-- Section Header -->
+      <div class="max-w-7xl mx-auto px-6 md:px-12 mb-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-pink-500/10 border border-pink-500/20 text-pink-400 text-xs font-mono uppercase tracking-wider mb-3">
+            <i data-lucide="film" class="w-3.5 h-3.5"></i>
+            <span>Scroll-Controlled Video</span>
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+            Frame-by-Frame Scroll Scrubbing
+          </h2>
+          <p class="text-slate-400 mt-2 text-sm sm:text-base max-w-xl">
+            Scroll up and down to scrub through the video animation frame-by-frame with synchronized story callouts.
+          </p>
+        </div>
+
+        <!-- Custom Video File Loader & Status Pill -->
+        <div class="flex flex-wrap items-center gap-3">
+          <label for="video-file-input" class="cursor-pointer inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-slate-300 hover:text-white text-xs font-mono transition-all group">
+            <i data-lucide="upload" class="w-3.5 h-3.5 text-indigo-400 group-hover:scale-110 transition-transform"></i>
+            <span>Choose Any Video File</span>
+          </label>
+          <input type="file" id="video-file-input" accept="video/mp4,video/webm,video/mov,video/ogg" class="hidden" />
+          
+          <div class="flex items-center gap-2 px-3 py-2 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-mono">
+            <i data-lucide="clock" class="w-3.5 h-3.5"></i>
+            <span id="video-time-display">0.00s / 0.00s</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pinned Video Screen Wrapper -->
+      <div class="video-pin-container max-w-6xl mx-auto px-6 relative">
+        <div id="video-player-box" class="video-player-frame relative rounded-3xl overflow-hidden glass-card border border-white/15 shadow-2xl shadow-indigo-500/10">
+          
+          <!-- Video Element (Scrubbed on Scroll) -->
+          <video id="scroll-scrub-video" class="w-full h-[52vh] sm:h-[65vh] lg:h-[75vh] object-cover rounded-3xl" muted playsinline preload="auto">
+            <!-- High quality demo stream & local video support -->
+            <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4" />
+            <source src="./video.mp4" type="video/mp4" />
+            Your browser does not support HTML5 video.
+          </video>
+
+          <!-- Gradient Vignette & Overlay -->
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-slate-950/40 pointer-events-none"></div>
+
+          <!-- Video Scrub Timeline Bar Overlay -->
+          <div class="absolute bottom-6 left-6 right-6 z-20 pointer-events-none">
+            <div class="flex items-center justify-between text-[11px] font-mono text-slate-300 mb-2 px-1">
+              <span class="flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-indigo-400 animate-ping"></span> SCROLL SCRUBBING ACTIVE</span>
+              <span id="video-progress-percent">0%</span>
+            </div>
+            <div class="w-full h-1.5 rounded-full bg-white/10 backdrop-blur-md overflow-hidden">
+              <div id="video-scrub-bar" class="h-full bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 rounded-full w-0 transition-all duration-75"></div>
+            </div>
+          </div>
+
+          <!-- Dynamic Story Cards Triggered at specific scroll percentages -->
+          <div id="video-caption-1" class="video-story-caption absolute top-8 left-8 sm:top-12 sm:left-12 max-w-sm glass-card p-5 rounded-2xl border border-white/20 backdrop-blur-xl z-20 transition-all duration-500 opacity-100">
+            <div class="text-[10px] font-mono text-indigo-400 uppercase tracking-widest mb-1">01 / CONCEPT</div>
+            <h4 class="text-lg font-display font-bold text-white mb-1">Interactive Motion Scenography</h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Experience dynamic visual storytelling with frame-perfect synchronization controlled entirely by your scroll gesture.
+            </p>
+          </div>
+
+          <div id="video-caption-2" class="video-story-caption absolute top-8 right-8 sm:top-12 sm:right-12 max-w-sm glass-card p-5 rounded-2xl border border-white/20 backdrop-blur-xl z-20 transition-all duration-500 opacity-0 pointer-events-none">
+            <div class="text-[10px] font-mono text-purple-400 uppercase tracking-widest mb-1">02 / ARCHITECTURE</div>
+            <h4 class="text-lg font-display font-bold text-white mb-1">Ultra Smooth GPU Scrubbing</h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Lenis physics and GSAP ScrollTrigger drive the video playback head with zero input lag and native hardware acceleration.
+            </p>
+          </div>
+
+          <div id="video-caption-3" class="video-story-caption absolute bottom-16 left-8 sm:bottom-20 sm:left-12 max-w-sm glass-card p-5 rounded-2xl border border-white/20 backdrop-blur-xl z-20 transition-all duration-500 opacity-0 pointer-events-none">
+            <div class="text-[10px] font-mono text-emerald-400 uppercase tracking-widest mb-1">03 / REAL-TIME</div>
+            <h4 class="text-lg font-display font-bold text-white mb-1">High-Impact Product Visuals</h4>
+            <p class="text-xs text-slate-300 leading-relaxed">
+              Perfect for product teardowns, 3D render sequences, cinematic showreels, and immersive brand experiences.
+            </p>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== ABOUT & BENTO GRID SECTION ==================== -->
+    <section id="about" class="py-24 px-6 md:px-12 max-w-7xl mx-auto relative">
+      
+      <!-- Section Header -->
+      <div class="section-title-wrap text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-mono uppercase tracking-wider mb-3">
+          <i data-lucide="user" class="w-3.5 h-3.5"></i>
+          <span>About Me</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+          Engineering with Purpose, <br />
+          Designing with Passion
+        </h2>
+        <p class="text-slate-400 mt-4 text-base sm:text-lg">
+          A blend of creative design sensibilities and rigorous software engineering principles.
+        </p>
+      </div>
+
+      <!-- Bento Grid Layout -->
+      <div class="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6 bento-grid">
+        
+        <!-- Bento 1: Main Introduction (Col span 2) -->
+        <div class="bento-card md:col-span-2 p-8 rounded-3xl relative overflow-hidden group">
+          <div class="flex items-start justify-between mb-6">
+            <div class="p-3 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+              <i data-lucide="compass" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-xs text-slate-500">01 / PHILOSOPHY</span>
+          </div>
+          <h3 class="text-2xl font-display font-bold text-white mb-4">
+            Bridging the gap between engineering rigor and creative aesthetics
+          </h3>
+          <p class="text-slate-300 leading-relaxed text-sm sm:text-base mb-6">
+            I believe software should not merely function—it should delight. By merging cutting-edge frontend architecture with physics-based animations, I craft interfaces that feel alive, intuitive, and remarkably fast.
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs font-mono text-indigo-300">
+            <span class="px-3 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20">⚡ 60-120 FPS Performance</span>
+            <span class="px-3 py-1 rounded-lg bg-purple-500/10 border border-purple-500/20">📐 Pixel-Perfect Typography</span>
+            <span class="px-3 py-1 rounded-lg bg-emerald-500/10 border border-emerald-500/20">♿ Accessible & Responsive</span>
+          </div>
+        </div>
+
+        <!-- Bento 2: Code Quality & Architecture -->
+        <div class="bento-card md:col-span-1 p-8 rounded-3xl relative overflow-hidden group">
+          <div class="flex items-start justify-between mb-6">
+            <div class="p-3 rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20">
+              <i data-lucide="cpu" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-xs text-slate-500">02 / CRAFT</span>
+          </div>
+          <h3 class="text-xl font-display font-bold text-white mb-2">Modern Stack</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            Clean code, modular architecture, automated testing, and CI/CD pipelines for production stability.
+          </p>
+          <div class="mt-auto pt-4 border-t border-white/5 flex items-center gap-2 text-xs font-mono text-purple-300">
+            <i data-lucide="shield-check" class="w-4 h-4 text-emerald-400"></i>
+            <span>TypeScript & Strict Mode</span>
+          </div>
+        </div>
+
+        <!-- Bento 3: Location & Availability -->
+        <div class="bento-card md:col-span-1 p-8 rounded-3xl relative overflow-hidden group">
+          <div class="flex items-start justify-between mb-6">
+            <div class="p-3 rounded-2xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+              <i data-lucide="globe-2" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-xs text-slate-500">03 / LOCATION</span>
+          </div>
+          <h3 class="text-xl font-display font-bold text-white mb-2">Global Remote</h3>
+          <p class="text-slate-400 text-sm leading-relaxed mb-4">
+            Available worldwide for high-impact contracts, remote roles, and consulting.
+          </p>
+          <div class="flex items-center gap-2 text-xs font-mono text-emerald-400">
+            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+            <span>UTC-8 to UTC+9 Friendly</span>
+          </div>
+        </div>
+
+        <!-- Bento 4: Creative Motion & Animation -->
+        <div class="bento-card md:col-span-2 lg:col-span-2 p-8 rounded-3xl relative overflow-hidden group">
+          <div class="flex items-start justify-between mb-6">
+            <div class="p-3 rounded-2xl bg-pink-500/10 text-pink-400 border border-pink-500/20">
+              <i data-lucide="sparkles" class="w-6 h-6"></i>
+            </div>
+            <span class="font-mono text-xs text-slate-500">04 / MOTION</span>
+          </div>
+          <h3 class="text-2xl font-display font-bold text-white mb-2">Scroll-Driven Choreography</h3>
+          <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
+            Transforming mundane scrolling into an interactive journey. Leveraging GSAP ScrollTrigger, Lenis momentum scroll, and WebGL to captivate users and elevate brand storytelling.
+          </p>
+          <div class="grid grid-cols-3 gap-3 text-center font-mono text-xs mt-4">
+            <div class="p-3 rounded-xl bg-white/5 border border-white/5">
+              <div class="text-indigo-400 font-bold text-lg">0ms</div>
+              <div class="text-slate-500">Layout Jitter</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white/5 border border-white/5">
+              <div class="text-purple-400 font-bold text-lg">120Hz</div>
+              <div class="text-slate-500">ProMotion Ready</div>
+            </div>
+            <div class="p-3 rounded-xl bg-white/5 border border-white/5">
+              <div class="text-emerald-400 font-bold text-lg">100%</div>
+              <div class="text-slate-500">Fluid Responsive</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bento 5: Quick Connect -->
+        <div class="bento-card md:col-span-1 lg:col-span-2 p-8 rounded-3xl relative overflow-hidden group flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between mb-6">
+              <div class="p-3 rounded-2xl bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                <i data-lucide="coffee" class="w-6 h-6"></i>
+              </div>
+              <span class="font-mono text-xs text-slate-500">05 / CONNECT</span>
+            </div>
+            <h3 class="text-2xl font-display font-bold text-white mb-2">Let's build something unforgettable</h3>
+            <p class="text-slate-300 text-sm mb-6">
+              Got an ambitious project, creative vision, or product in mind? Let's discuss how we can bring it to life.
+            </p>
+          </div>
+          <a href="#contact" class="inline-flex items-center justify-between p-4 rounded-2xl bg-white/5 hover:bg-white/10 border border-white/10 text-white font-medium group/link transition-all">
+            <span>Start a conversation</span>
+            <i data-lucide="arrow-right" class="w-4 h-4 group-hover/link:translate-x-1 transition-transform text-indigo-400"></i>
+          </a>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==================== SKILLS & CAPABILITIES SECTION ==================== -->
+    <section id="skills" class="py-24 px-6 md:px-12 max-w-7xl mx-auto relative">
+      
+      <!-- Section Header -->
+      <div class="section-title-wrap text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-500/10 border border-purple-500/20 text-purple-400 text-xs font-mono uppercase tracking-wider mb-3">
+          <i data-lucide="cpu" class="w-3.5 h-3.5"></i>
+          <span>Technical Repertoire</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+          Tools, Frameworks & Specializations
+        </h2>
+        <p class="text-slate-400 mt-4 text-base sm:text-lg">
+          Mastery honed over years of shipping production systems and creative experiments.
+        </p>
+      </div>
+
+      <!-- Skills Categories Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 skills-grid">
+        
+        <!-- Category 1: Frontend & Interface -->
+        <div class="skill-category-card p-8 rounded-3xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-3 rounded-2xl bg-indigo-500/10 text-indigo-400 border border-indigo-500/20">
+              <i data-lucide="layout" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-display font-bold text-white">Frontend Architecture</h3>
+              <p class="text-xs font-mono text-slate-500">UI / UX / Interactive</p>
+            </div>
+          </div>
+          
+          <div class="space-y-4">
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">React / Next.js 14 / Vue</span>
+                <span class="text-indigo-400">95%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full skill-progress" data-progress="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">TypeScript / ESNext</span>
+                <span class="text-indigo-400">92%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full skill-progress" data-progress="92%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Tailwind CSS / CSS Grid / SASS</span>
+                <span class="text-indigo-400">98%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-indigo-500 to-purple-500 rounded-full skill-progress" data-progress="98%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-white/5 flex flex-wrap gap-1.5">
+            <span class="skill-pill">Vite</span>
+            <span class="skill-pill">Redux Toolkit</span>
+            <span class="skill-pill">Zustand</span>
+            <span class="skill-pill">TanStack Query</span>
+          </div>
+        </div>
+
+        <!-- Category 2: Motion & Creative Interaction -->
+        <div class="skill-category-card p-8 rounded-3xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-3 rounded-2xl bg-purple-500/10 text-purple-400 border border-purple-500/20">
+              <i data-lucide="wand-2" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-display font-bold text-white">Motion & Graphics</h3>
+              <p class="text-xs font-mono text-slate-500">Scroll / 3D / Micro-animations</p>
+            </div>
+          </div>
+          
+          <div class="space-y-4">
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">GSAP & ScrollTrigger</span>
+                <span class="text-purple-400">96%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full skill-progress" data-progress="96%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Framer Motion</span>
+                <span class="text-purple-400">90%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full skill-progress" data-progress="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Three.js / Canvas 2D</span>
+                <span class="text-purple-400">82%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-purple-500 to-pink-500 rounded-full skill-progress" data-progress="82%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-white/5 flex flex-wrap gap-1.5">
+            <span class="skill-pill">Lenis Scroll</span>
+            <span class="skill-pill">SVG Animation</span>
+            <span class="skill-pill">Parallax</span>
+            <span class="skill-pill">Physics Springs</span>
+          </div>
+        </div>
+
+        <!-- Category 3: Backend, Cloud & Tools -->
+        <div class="skill-category-card p-8 rounded-3xl">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="p-3 rounded-2xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+              <i data-lucide="server" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="text-xl font-display font-bold text-white">Backend & DevOps</h3>
+              <p class="text-xs font-mono text-slate-500">APIs / Databases / Infra</p>
+            </div>
+          </div>
+          
+          <div class="space-y-4">
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Node.js / Express / NestJS</span>
+                <span class="text-cyan-400">88%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full skill-progress" data-progress="88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">PostgreSQL / Prisma / MongoDB</span>
+                <span class="text-cyan-400">86%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full skill-progress" data-progress="86%"></div>
+              </div>
+            </div>
+
+            <div class="skill-bar-wrap">
+              <div class="flex justify-between text-xs font-mono mb-1">
+                <span class="text-slate-300">Docker / CI-CD / Vercel / AWS</span>
+                <span class="text-cyan-400">84%</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-white/5 overflow-hidden">
+                <div class="h-full bg-gradient-to-r from-cyan-500 to-blue-500 rounded-full skill-progress" data-progress="84%"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-6 pt-6 border-t border-white/5 flex flex-wrap gap-1.5">
+            <span class="skill-pill">GraphQL</span>
+            <span class="skill-pill">RESTful APIs</span>
+            <span class="skill-pill">Redis</span>
+            <span class="skill-pill">Git / GitHub</span>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==================== HORIZONTAL SCROLL FEATURED PROJECTS ==================== -->
+    <section id="projects" class="projects-pin-section relative overflow-hidden bg-slate-950/60 py-24">
+      
+      <!-- Section Intro Sticky Header -->
+      <div class="projects-header-container max-w-7xl mx-auto px-6 md:px-12 mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-mono uppercase tracking-wider mb-3">
+            <i data-lucide="layers" class="w-3.5 h-3.5"></i>
+            <span>Featured Case Studies</span>
+          </div>
+          <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+            Selected Works & Experiments
+          </h2>
+        </div>
+        <div class="flex items-center gap-3 text-slate-400 text-sm font-mono">
+          <span class="hidden sm:inline">Scroll down to slide horizontally</span>
+          <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-white/5 border border-white/10 text-indigo-400">
+            <i data-lucide="move-horizontal" class="w-4 h-4 animate-pulse"></i>
+            <span id="project-counter">01 / 04</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Horizontal Sliding Track Container -->
+      <div class="horizontal-scroll-track-wrapper">
+        <div class="horizontal-scroll-track" id="projects-track">
+          
+          <!-- Project Card 1 -->
+          <div class="project-slide-card">
+            <div class="project-card-inner glass-card group">
+              <!-- Visual Mockup Container -->
+              <div class="project-visual-box relative overflow-hidden rounded-2xl bg-gradient-to-br from-indigo-900/40 via-purple-900/20 to-slate-900 border border-white/10">
+                <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+                <!-- Abstract UI Showcase -->
+                <div class="project-art-preview flex flex-col justify-between p-6 h-full relative z-10">
+                  <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 font-mono text-xs">AI & Cloud</span>
+                    <span class="text-slate-400 font-mono text-xs">2026</span>
+                  </div>
+                  <div class="my-auto text-center py-8">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-indigo-600/30 border border-indigo-400/30 flex items-center justify-center text-indigo-300 shadow-2xl shadow-indigo-500/30 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
+                      <i data-lucide="sparkles" class="w-10 h-10"></i>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono text-slate-400 pt-2 border-t border-white/5">
+                    <span>Active Users: 12k+</span>
+                    <span>Status: Production</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Project Info -->
+              <div class="project-info-box flex flex-col justify-between pt-6">
+                <div>
+                  <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="project-tag">Next.js 14</span>
+                    <span class="project-tag">OpenAI API</span>
+                    <span class="project-tag">Tailwind CSS</span>
+                    <span class="project-tag">GSAP</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold text-white group-hover:text-indigo-400 transition-colors">
+                    Aura AI Studio
+                  </h3>
+                  <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                    A generative AI workspace designed for creative directors and copywriters with multi-model prompt orchestration and real-time canvas rendering.
+                  </p>
+                </div>
+
+                <!-- Links -->
+                <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/10">
+                  <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link-btn" aria-label="Source code">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    <span>Code</span>
+                  </a>
+                  <a href="#projects" class="project-link-btn primary" aria-label="Live Demo">
+                    <span>Live Preview</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="project-slide-card">
+            <div class="project-card-inner glass-card group">
+              <div class="project-visual-box relative overflow-hidden rounded-2xl bg-gradient-to-br from-cyan-900/40 via-blue-900/20 to-slate-900 border border-white/10">
+                <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+                <div class="project-art-preview flex flex-col justify-between p-6 h-full relative z-10">
+                  <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-full bg-cyan-500/20 border border-cyan-500/30 text-cyan-300 font-mono text-xs">Enterprise SaaS</span>
+                    <span class="text-slate-400 font-mono text-xs">2025</span>
+                  </div>
+                  <div class="my-auto text-center py-8">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-cyan-600/30 border border-cyan-400/30 flex items-center justify-center text-cyan-300 shadow-2xl shadow-cyan-500/30 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-500">
+                      <i data-lucide="activity" class="w-10 h-10"></i>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono text-slate-400 pt-2 border-t border-white/5">
+                    <span>Latency: &lt;15ms</span>
+                    <span>Uptime: 99.99%</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info-box flex flex-col justify-between pt-6">
+                <div>
+                  <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="project-tag">TypeScript</span>
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">Node.js</span>
+                    <span class="project-tag">PostgreSQL</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold text-white group-hover:text-cyan-400 transition-colors">
+                    Nexus Flow Analytics
+                  </h3>
+                  <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                    Real-time observability and cloud pipeline orchestration dashboard with high-throughput event processing and dynamic charting.
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/10">
+                  <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link-btn">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    <span>Code</span>
+                  </a>
+                  <a href="#projects" class="project-link-btn primary">
+                    <span>Live Preview</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="project-slide-card">
+            <div class="project-card-inner glass-card group">
+              <div class="project-visual-box relative overflow-hidden rounded-2xl bg-gradient-to-br from-pink-900/40 via-purple-900/20 to-slate-900 border border-white/10">
+                <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+                <div class="project-art-preview flex flex-col justify-between p-6 h-full relative z-10">
+                  <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-full bg-pink-500/20 border border-pink-500/30 text-pink-300 font-mono text-xs">WebGL & 3D</span>
+                    <span class="text-slate-400 font-mono text-xs">2025</span>
+                  </div>
+                  <div class="my-auto text-center py-8">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-pink-600/30 border border-pink-400/30 flex items-center justify-center text-pink-300 shadow-2xl shadow-pink-500/30 group-hover:scale-110 group-hover:rotate-6 transition-all duration-500">
+                      <i data-lucide="box" class="w-10 h-10"></i>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono text-slate-400 pt-2 border-t border-white/5">
+                    <span>WebGL Shader</span>
+                    <span>Interactive 3D</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info-box flex flex-col justify-between pt-6">
+                <div>
+                  <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="project-tag">Three.js</span>
+                    <span class="project-tag">GLSL Shaders</span>
+                    <span class="project-tag">Lenis</span>
+                    <span class="project-tag">GSAP</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold text-white group-hover:text-pink-400 transition-colors">
+                    Synthetix 3D Visualizer
+                  </h3>
+                  <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                    Interactive WebGL 3D design experience featuring custom vertex shaders, particle simulations, and dynamic audio-reactive geometry.
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/10">
+                  <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link-btn">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    <span>Code</span>
+                  </a>
+                  <a href="#projects" class="project-link-btn primary">
+                    <span>Live Preview</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 4 -->
+          <div class="project-slide-card">
+            <div class="project-card-inner glass-card group">
+              <div class="project-visual-box relative overflow-hidden rounded-2xl bg-gradient-to-br from-emerald-900/40 via-teal-900/20 to-slate-900 border border-white/10">
+                <div class="absolute inset-0 bg-grid-pattern opacity-30"></div>
+                <div class="project-art-preview flex flex-col justify-between p-6 h-full relative z-10">
+                  <div class="flex items-center justify-between">
+                    <span class="px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 font-mono text-xs">FinTech / Web3</span>
+                    <span class="text-slate-400 font-mono text-xs">2024</span>
+                  </div>
+                  <div class="my-auto text-center py-8">
+                    <div class="w-20 h-20 mx-auto rounded-2xl bg-emerald-600/30 border border-emerald-400/30 flex items-center justify-center text-emerald-300 shadow-2xl shadow-emerald-500/30 group-hover:scale-110 group-hover:-rotate-6 transition-all duration-500">
+                      <i data-lucide="trending-up" class="w-10 h-10"></i>
+                    </div>
+                  </div>
+                  <div class="flex items-center justify-between text-xs font-mono text-slate-400 pt-2 border-t border-white/5">
+                    <span>WebSockets</span>
+                    <span>Orderbook Engine</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-info-box flex flex-col justify-between pt-6">
+                <div>
+                  <div class="flex flex-wrap gap-2 mb-3">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">WebSockets</span>
+                    <span class="project-tag">ECharts</span>
+                    <span class="project-tag">Tailwind</span>
+                  </div>
+                  <h3 class="text-2xl font-display font-bold text-white group-hover:text-emerald-400 transition-colors">
+                    CryptoPulse Terminal
+                  </h3>
+                  <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                    Ultra low-latency financial trading terminal with real-time order books, sub-second chart updates, and customizable multi-window layouts.
+                  </p>
+                </div>
+
+                <div class="flex items-center gap-4 mt-6 pt-4 border-t border-white/10">
+                  <a href="https://github.com" target="_blank" rel="noreferrer" class="project-link-btn">
+                    <i data-lucide="github" class="w-4 h-4"></i>
+                    <span>Code</span>
+                  </a>
+                  <a href="#projects" class="project-link-btn primary">
+                    <span>Live Preview</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== EXPERIENCE & JOURNEY TIMELINE ==================== -->
+    <section id="experience" class="py-24 px-6 md:px-12 max-w-5xl mx-auto relative">
+      
+      <!-- Section Header -->
+      <div class="section-title-wrap text-center max-w-3xl mx-auto mb-20">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-mono uppercase tracking-wider mb-3">
+          <i data-lucide="milestone" class="w-3.5 h-3.5"></i>
+          <span>Career Path</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+          Experience & Milestones
+        </h2>
+        <p class="text-slate-400 mt-4 text-base sm:text-lg">
+          The continuous evolution of skills, responsibilities, and leadership.
+        </p>
+      </div>
+
+      <!-- Animated Timeline Container -->
+      <div class="timeline-container relative">
+        
+        <!-- Center Progress Line Background & Fill SVG -->
+        <div class="timeline-svg-wrapper absolute left-4 md:left-1/2 top-0 bottom-0 -translate-x-1/2 w-8 h-full pointer-events-none z-0">
+          <svg class="w-full h-full" preserveAspectRatio="none">
+            <line x1="50%" y1="0" x2="50%" y2="100%" stroke="rgba(255,255,255,0.08)" stroke-width="3" stroke-dasharray="6 6" />
+            <line id="timeline-progress-line" x1="50%" y1="0" x2="50%" y2="100%" stroke="url(#timeline-gradient)" stroke-width="4" stroke-linecap="round" />
+            <defs>
+              <linearGradient id="timeline-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#6366f1" />
+                <stop offset="50%" stop-color="#a855f7" />
+                <stop offset="100%" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+
+        <!-- Timeline Items -->
+        <div class="space-y-16 relative z-10">
+          
+          <!-- Item 1 -->
+          <div class="timeline-item flex flex-col md:flex-row items-start gap-8 group">
+            <!-- Left Side / Date -->
+            <div class="md:w-1/2 md:text-right pl-12 md:pl-0 md:pr-12">
+              <span class="inline-block px-3 py-1 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-mono text-xs mb-2">2024 — Present</span>
+              <h3 class="text-2xl font-display font-bold text-white">Senior Creative Engineer</h3>
+              <p class="text-slate-400 font-medium text-sm">Velocity Digital Labs • San Francisco / Remote</p>
+            </div>
+            
+            <!-- Node Pin -->
+            <div class="timeline-node absolute left-4 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-slate-900 border-2 border-indigo-500 shadow-lg shadow-indigo-500/50 flex items-center justify-center group-hover:scale-125 transition-transform duration-300">
+              <div class="w-2 h-2 rounded-full bg-indigo-400"></div>
+            </div>
+
+            <!-- Right Side / Card Details -->
+            <div class="md:w-1/2 pl-12 md:pl-12">
+              <div class="glass-card p-6 rounded-2xl border border-white/10 hover:border-indigo-500/30 transition-all">
+                <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                  Leading frontend architecture and interactive motion experiences for high-profile client applications. Mentoring engineers and establishing design system standards with GSAP & Next.js.
+                </p>
+                <ul class="space-y-1.5 text-xs text-slate-400 font-mono">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Improved Lighthouse performance scores from 68 to 99</li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-400"></i> Built reusable motion engine utilized across 15+ apps</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item flex flex-col md:flex-row-reverse items-start gap-8 group">
+            <!-- Right Side / Date (in reverse layout) -->
+            <div class="md:w-1/2 md:text-left pl-12 md:pl-12">
+              <span class="inline-block px-3 py-1 rounded-full bg-purple-500/10 text-purple-400 border border-purple-500/20 font-mono text-xs mb-2">2022 — 2024</span>
+              <h3 class="text-2xl font-display font-bold text-white">Full Stack Developer</h3>
+              <p class="text-slate-400 font-medium text-sm">Hyperion Software Systems • Remote</p>
+            </div>
+            
+            <!-- Node Pin -->
+            <div class="timeline-node absolute left-4 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-slate-900 border-2 border-purple-500 shadow-lg shadow-purple-500/50 flex items-center justify-center group-hover:scale-125 transition-transform duration-300">
+              <div class="w-2 h-2 rounded-full bg-purple-400"></div>
+            </div>
+
+            <!-- Left Side / Card Details -->
+            <div class="md:w-1/2 pl-12 md:pl-0 md:pr-12">
+              <div class="glass-card p-6 rounded-2xl border border-white/10 hover:border-purple-500/30 transition-all">
+                <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                  Engineered real-time SaaS portals, custom REST & GraphQL APIs, and responsive micro-frontends with React, TypeScript, Node.js, and PostgreSQL.
+                </p>
+                <ul class="space-y-1.5 text-xs text-slate-400 font-mono">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-purple-400"></i> Reduced API payload size by 45% via GraphQL batching</li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-purple-400"></i> Integrated automated end-to-end testing with Playwright</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item flex flex-col md:flex-row items-start gap-8 group">
+            <!-- Left Side / Date -->
+            <div class="md:w-1/2 md:text-right pl-12 md:pl-0 md:pr-12">
+              <span class="inline-block px-3 py-1 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-mono text-xs mb-2">2020 — 2022</span>
+              <h3 class="text-2xl font-display font-bold text-white">Frontend UI Engineer</h3>
+              <p class="text-slate-400 font-medium text-sm">PixelCraft Interactive</p>
+            </div>
+            
+            <!-- Node Pin -->
+            <div class="timeline-node absolute left-4 md:left-1/2 -translate-x-1/2 w-6 h-6 rounded-full bg-slate-900 border-2 border-cyan-500 shadow-lg shadow-cyan-500/50 flex items-center justify-center group-hover:scale-125 transition-transform duration-300">
+              <div class="w-2 h-2 rounded-full bg-cyan-400"></div>
+            </div>
+
+            <!-- Right Side / Card Details -->
+            <div class="md:w-1/2 pl-12 md:pl-12">
+              <div class="glass-card p-6 rounded-2xl border border-white/10 hover:border-cyan-500/30 transition-all">
+                <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                  Crafted bespoke marketing sites, eCommerce landing experiences, and accessible web components for international brands.
+                </p>
+                <ul class="space-y-1.5 text-xs text-slate-400 font-mono">
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-cyan-400"></i> Delivered 20+ responsive web projects on tight deadlines</li>
+                  <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-cyan-400"></i> Introduced CSS modern animations & utility workflow</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==================== SCROLL-TRIGGERED STATS & METRICS ==================== -->
+    <section id="stats" class="py-24 px-6 md:px-12 max-w-7xl mx-auto relative">
+      
+      <div class="glass-card rounded-3xl p-10 md:p-16 border border-white/10 relative overflow-hidden">
+        <div class="absolute -right-20 -bottom-20 w-80 h-80 bg-indigo-600/10 rounded-full blur-3xl pointer-events-none"></div>
+        
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 text-center">
+          
+          <!-- Stat 1 -->
+          <div class="stat-card">
+            <div class="text-4xl sm:text-6xl font-display font-extrabold text-white tracking-tight mb-2 flex items-center justify-center">
+              <span class="stat-number" data-target="5">0</span><span class="text-indigo-400">+</span>
+            </div>
+            <div class="text-xs sm:text-sm font-mono text-slate-400 uppercase tracking-wider">Years Experience</div>
+          </div>
+
+          <!-- Stat 2 -->
+          <div class="stat-card">
+            <div class="text-4xl sm:text-6xl font-display font-extrabold text-white tracking-tight mb-2 flex items-center justify-center">
+              <span class="stat-number" data-target="45">0</span><span class="text-purple-400">+</span>
+            </div>
+            <div class="text-xs sm:text-sm font-mono text-slate-400 uppercase tracking-wider">Projects Completed</div>
+          </div>
+
+          <!-- Stat 3 -->
+          <div class="stat-card">
+            <div class="text-4xl sm:text-6xl font-display font-extrabold text-white tracking-tight mb-2 flex items-center justify-center">
+              <span class="stat-number" data-target="99">0</span><span class="text-pink-400">%</span>
+            </div>
+            <div class="text-xs sm:text-sm font-mono text-slate-400 uppercase tracking-wider">Client Satisfaction</div>
+          </div>
+
+          <!-- Stat 4 -->
+          <div class="stat-card">
+            <div class="text-4xl sm:text-6xl font-display font-extrabold text-white tracking-tight mb-2 flex items-center justify-center">
+              <span class="stat-number" data-target="250">0</span><span class="text-cyan-400">k+</span>
+            </div>
+            <div class="text-xs sm:text-sm font-mono text-slate-400 uppercase tracking-wider">Lines of Clean Code</div>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== LOGO / TECH MARQUEE ==================== -->
+    <div class="py-12 overflow-hidden border-y border-white/5 bg-slate-950/40 relative">
+      <div class="marquee-track flex items-center gap-12 text-slate-400 font-mono text-sm font-semibold tracking-wider uppercase whitespace-nowrap">
+        <span>✦ REACT & NEXT.JS</span>
+        <span>✦ GSAP SCROLLTRIGGER</span>
+        <span>✦ TYPESCRIPT</span>
+        <span>✦ TAILWIND CSS</span>
+        <span>✦ NODE.JS & PYTHON</span>
+        <span>✦ THREE.JS 3D</span>
+        <span>✦ POSTGRESQL & PRISMA</span>
+        <span>✦ LENIS SMOOTH SCROLL</span>
+        <span>✦ DOCKER & CLOUD</span>
+        <!-- Duplicated for seamless loop -->
+        <span>✦ REACT & NEXT.JS</span>
+        <span>✦ GSAP SCROLLTRIGGER</span>
+        <span>✦ TYPESCRIPT</span>
+        <span>✦ TAILWIND CSS</span>
+        <span>✦ NODE.JS & PYTHON</span>
+        <span>✦ THREE.JS 3D</span>
+        <span>✦ POSTGRESQL & PRISMA</span>
+        <span>✦ LENIS SMOOTH SCROLL</span>
+        <span>✦ DOCKER & CLOUD</span>
+      </div>
+    </div>
+
+    <!-- ==================== CONTACT & INTERACTIVE CTA ==================== -->
+    <section id="contact" class="py-24 px-6 md:px-12 max-w-6xl mx-auto relative">
+      
+      <div class="section-title-wrap text-center max-w-3xl mx-auto mb-16">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-pink-500/10 border border-pink-500/20 text-pink-400 text-xs font-mono uppercase tracking-wider mb-3">
+          <i data-lucide="send" class="w-3.5 h-3.5"></i>
+          <span>Let's Connect</span>
+        </div>
+        <h2 class="text-3xl sm:text-5xl font-display font-bold text-white tracking-tight">
+          Have a Project in Mind?
+        </h2>
+        <p class="text-slate-400 mt-4 text-base sm:text-lg">
+          Whether you want to discuss an exciting role, collaborate on a project, or just say hi, my inbox is always open.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-8">
+        
+        <!-- Contact Info Left (2 Cols) -->
+        <div class="lg:col-span-2 space-y-6">
+          <div class="glass-card p-8 rounded-3xl border border-white/10">
+            <h3 class="text-xl font-display font-bold text-white mb-4">Contact Information</h3>
+            <p class="text-slate-300 text-sm leading-relaxed mb-6">
+              Feel free to reach out directly via email or connect with me on social platforms.
+            </p>
+
+            <div class="space-y-4 text-sm">
+              <!-- Email Item with Copy Button -->
+              <div class="flex items-center justify-between p-3.5 rounded-2xl bg-white/5 border border-white/10 group">
+                <div class="flex items-center gap-3 overflow-hidden">
+                  <div class="p-2 rounded-xl bg-indigo-500/10 text-indigo-400">
+                    <i data-lucide="mail" class="w-4 h-4"></i>
+                  </div>
+                  <span id="email-text" class="text-slate-200 font-mono text-xs truncate">sujankumar.dev@gmail.com</span>
+                </div>
+                <button id="copy-email-btn" class="p-2 rounded-lg hover:bg-white/10 text-slate-400 hover:text-white transition-colors" title="Copy Email">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                </button>
+              </div>
+
+              <!-- Location Item -->
+              <div class="flex items-center gap-3 p-3.5 rounded-2xl bg-white/5 border border-white/10">
+                <div class="p-2 rounded-xl bg-purple-500/10 text-purple-400">
+                  <i data-lucide="map-pin" class="w-4 h-4"></i>
+                </div>
+                <div>
+                  <div class="text-xs text-slate-400 font-mono">Location</div>
+                  <div class="text-slate-200 font-medium text-xs">Global Remote / Available Worldwide</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <div class="mt-8 pt-6 border-t border-white/10">
+              <div class="text-xs font-mono text-slate-400 mb-3 uppercase tracking-wider">Social Channels</div>
+              <div class="flex items-center gap-3">
+                <a href="https://github.com" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="GitHub">
+                  <i data-lucide="github" class="w-4 h-4"></i>
+                </a>
+                <a href="https://linkedin.com" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="LinkedIn">
+                  <i data-lucide="linkedin" class="w-4 h-4"></i>
+                </a>
+                <a href="https://twitter.com" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="Twitter">
+                  <i data-lucide="twitter" class="w-4 h-4"></i>
+                </a>
+                <a href="https://dribbble.com" target="_blank" rel="noreferrer" class="social-icon-btn" aria-label="Dribbble">
+                  <i data-lucide="dribbble" class="w-4 h-4"></i>
+                </a>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Contact Form Right (3 Cols) -->
+        <div class="lg:col-span-3">
+          <div class="glass-card p-8 sm:p-10 rounded-3xl border border-white/10">
+            <form id="contact-form" class="space-y-6">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <div>
+                  <label for="name" class="block text-xs font-mono text-slate-300 mb-2">YOUR NAME</label>
+                  <input type="text" id="name" required placeholder="Jane Doe" class="form-input" />
+                </div>
+                <div>
+                  <label for="email" class="block text-xs font-mono text-slate-300 mb-2">EMAIL ADDRESS</label>
+                  <input type="email" id="email" required placeholder="jane@example.com" class="form-input" />
+                </div>
+              </div>
+
+              <div>
+                <label for="subject" class="block text-xs font-mono text-slate-300 mb-2">SUBJECT / PROJECT TYPE</label>
+                <input type="text" id="subject" placeholder="New Project Collaboration / Opportunity" class="form-input" />
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-mono text-slate-300 mb-2">MESSAGE</label>
+                <textarea id="message" rows="4" required placeholder="Tell me a bit about your timeline, scope, and goals..." class="form-input resize-none"></textarea>
+              </div>
+
+              <button type="submit" id="submit-btn" class="w-full py-4 rounded-xl bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500 text-white font-semibold text-sm flex items-center justify-center gap-2 hover:shadow-lg hover:shadow-indigo-500/25 hover:scale-[1.01] active:scale-[0.99] transition-all">
+                <span>Send Message</span>
+                <i data-lucide="send" class="w-4 h-4"></i>
+              </button>
+
+              <div id="form-toast" class="hidden p-4 rounded-xl bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs font-mono text-center">
+                ✓ Message sent successfully! I'll get back to you shortly.
+              </div>
+
+            </form>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
   </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="py-12 border-t border-white/5 relative z-10 px-6">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-xs text-slate-500 font-mono">
+      <div>
+        © 2026 Sujan Kumar. Built with GSAP ScrollTrigger & Lenis.
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#hero" class="hover:text-white transition-colors">Back to Top ↑</a>
+        <a href="https://github.com" target="_blank" class="hover:text-white transition-colors">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" class="hover:text-white transition-colors">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING SCROLL TO TOP WITH PROGRESS RING ==================== -->
+  <button id="back-to-top" class="fixed bottom-8 right-8 z-40 p-3 rounded-full glass-card border border-white/20 text-white opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 shadow-2xl" aria-label="Back to top">
+    <!-- SVG Circular Progress Ring -->
+    <svg class="w-10 h-10 -rotate-90" viewBox="0 0 36 36">
+      <path class="text-slate-800" stroke-width="3" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+      <path id="scroll-progress-circle" class="text-indigo-400" stroke-dasharray="100, 100" stroke-dashoffset="100" stroke-width="3" stroke-linecap="round" stroke="currentColor" fill="none" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+    </svg>
+    <i data-lucide="arrow-up" class="w-4 h-4 absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white"></i>
+  </button>
+
+  <!-- Script File -->
+  <script src="script.js"></script>
 </body>
 </html>
