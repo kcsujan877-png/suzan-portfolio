@@ -128,8 +128,7 @@ body {
     pointer-events: none;
     z-index: 9999;
     transform: translate(-50%, -50%);
-    /* Removed transform transition to allow JS interpolation engine to move smoothly */
-    transition: width 0.2s ease, height 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    transition: opacity 0.2s ease, transform 0.1s ease;
   }
 
   .cursor-outline {
@@ -143,8 +142,7 @@ body {
     pointer-events: none;
     z-index: 9998;
     transform: translate(-50%, -50%);
-    /* Removed transform transition to avoid delay/stutter during mouse moves */
-    transition: width 0.2s ease, height 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+    transition: width 0.2s ease, height 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
   }
 
   body:hover .cursor-dot,
@@ -175,8 +173,7 @@ body {
   border-radius: 50%;
   filter: blur(120px);
   opacity: 0.8;
-  /* Added GPU acceleration triggers instead of continuous will-change computation loops */
-  transform: translate3d(0, 0, 0);
+  will-change: transform;
 }
 
 .glow-1 {
@@ -317,4 +314,366 @@ body {
   justify-content: center;
   width: 2.75rem;
   height: 2.75rem;
+  border-radius: 0.75rem;
+  background: var(--bg-surface-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: all 0.2s ease;
 }
+
+.social-icon-btn:hover {
+  color: #ffffff;
+  background: var(--accent-primary);
+  border-color: var(--accent-primary);
+  transform: translateY(-3px);
+}
+
+/* --------------------------------------------------------------------------
+   8. HERO PARALLAX & BADGES
+   -------------------------------------------------------------------------- */
+.hero-parallax-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.parallax-orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  will-change: transform;
+}
+
+.parallax-orb.orb-1 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.25) 0%, transparent 70%);
+  top: 15%;
+  left: 15%;
+}
+
+.parallax-orb.orb-2 {
+  width: 450px;
+  height: 450px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.25) 0%, transparent 70%);
+  top: 25%;
+  right: 15%;
+}
+
+.parallax-badge {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1rem;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: #ffffff;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+  will-change: transform;
+}
+
+.parallax-badge.badge-1 {
+  top: 20%;
+  left: 10%;
+}
+
+.parallax-badge.badge-2 {
+  top: 35%;
+  right: 8%;
+}
+
+.parallax-badge.badge-3 {
+  bottom: 25%;
+  left: 15%;
+}
+
+@media (max-width: 768px) {
+  .parallax-badge {
+    display: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   9. BENTO GRID STYLES
+   -------------------------------------------------------------------------- */
+.bento-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s ease,
+              box-shadow 0.4s ease;
+  will-change: transform;
+}
+
+.bento-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-active);
+  box-shadow: 0 20px 40px -15px rgba(99, 102, 241, 0.2);
+}
+
+/* --------------------------------------------------------------------------
+   10. SKILLS CARDS & PROGRESS BARS
+   -------------------------------------------------------------------------- */
+.skill-category-card {
+  background: var(--bg-card);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  transition: all 0.3s ease;
+}
+
+.skill-category-card:hover {
+  border-color: var(--border-active);
+  transform: translateY(-4px);
+  box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.3);
+}
+
+.skill-progress {
+  width: 0%;
+  transition: width 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.skill-pill {
+  display: inline-block;
+  padding: 0.25rem 0.65rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  transition: all 0.2s ease;
+}
+
+.skill-pill:hover {
+  color: var(--text-main);
+  background: rgba(255, 255, 255, 0.08);
+  border-color: var(--border-active);
+}
+
+/* --------------------------------------------------------------------------
+   11. HORIZONTAL SCROLL FEATURED PROJECTS
+   -------------------------------------------------------------------------- */
+.projects-pin-section {
+  width: 100%;
+}
+
+.horizontal-scroll-track-wrapper {
+  overflow: hidden;
+  width: 100%;
+  padding-bottom: 2rem;
+}
+
+.horizontal-scroll-track {
+  display: flex;
+  gap: 2rem;
+  width: fit-content;
+  padding-left: 2rem;
+  padding-right: 4rem;
+  will-change: transform;
+}
+
+.project-slide-card {
+  flex: 0 0 450px;
+  width: 450px;
+}
+
+@media (max-width: 640px) {
+  .project-slide-card {
+    flex: 0 0 320px;
+    width: 320px;
+  }
+}
+
+.project-card-inner {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 1.5rem;
+  border-radius: 1.75rem;
+}
+
+.project-visual-box {
+  height: 240px;
+  width: 100%;
+}
+
+.project-tag {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.5rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.project-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.project-link-btn:hover {
+  color: #ffffff;
+}
+
+.project-link-btn.primary {
+  color: #818cf8;
+  margin-left: auto;
+}
+
+.project-link-btn.primary:hover {
+  color: #a5b4fc;
+}
+
+/* --------------------------------------------------------------------------
+   12. TIMELINE SECTION
+   -------------------------------------------------------------------------- */
+.timeline-container {
+  position: relative;
+}
+
+.timeline-svg-wrapper {
+  height: 100%;
+}
+
+.timeline-item {
+  position: relative;
+  transition: transform 0.4s ease;
+}
+
+/* --------------------------------------------------------------------------
+   13. MARQUEE INFINITE TICKER
+   -------------------------------------------------------------------------- */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 35s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   14. FORM INPUTS & INTERACTION
+   -------------------------------------------------------------------------- */
+.form-input {
+  width: 100%;
+  padding: 0.875rem 1.15rem;
+  border-radius: 0.875rem;
+  background: var(--input-bg);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  font-size: 0.875rem;
+  font-family: var(--font-sans);
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: var(--accent-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+.form-input::placeholder {
+  color: var(--text-dim);
+}
+
+/* --------------------------------------------------------------------------
+   15. ANIMATION KEYFRAMES
+   -------------------------------------------------------------------------- */
+@keyframes scroll-bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+.animate-scroll-bounce {
+  animation: scroll-bounce 1.8s ease-in-out infinite;
+}
+
+/* Active navigation link indicator */
+.nav-link.active {
+  color: #ffffff;
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+}
+
+/* Utility Helper Classes */
+.max-w-7xl { max-width: 80rem; }
+.max-w-6xl { max-width: 72rem; }
+.max-w-5xl { max-width: 64rem; }
+.max-w-4xl { max-width: 56rem; }
+.max-w-3xl { max-width: 48rem; }
+.max-w-2xl { max-width: 42rem; }
+
+/* --------------------------------------------------------------------------
+   16. SCROLL-DRIVEN VIDEO STYLING
+   -------------------------------------------------------------------------- */
+.scroll-video-section {
+  width: 100%;
+}
+
+.video-pin-container {
+  width: 100%;
+}
+
+.video-player-frame {
+  position: relative;
+  background: #000000;
+  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7),
+              0 0 30px rgba(99, 102, 241, 0.15);
+  transition: box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.video-player-frame:hover {
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 30px 70px -15px rgba(99, 102, 241, 0.25);
+}
+
+.video-story-caption {
+  transition: opacity 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.video-story-caption.active {
+  opacity: 1 !important;
+  transform: translateY(0) scale(1) !important;
+  pointer-events: auto !important;
+}
+
+.video-story-caption:not(.active) {
+  opacity: 0 !important;
+  transform: translateY(12px) scale(0.96) !important;
+  pointer-events: none !important;
+}
+
